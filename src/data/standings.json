@@ -16,43 +16,43 @@
   },
   {
     "position": 4,
-    "teamId": "LIV",
-    "teamName": "Liverpool FC"
-  },
-  {
-    "position": 5,
-    "teamId": "CHE",
-    "teamName": "Chelsea FC"
-  },
-  {
-    "position": 6,
-    "teamId": "EVE",
-    "teamName": "Everton FC"
-  },
-  {
-    "position": 7,
     "teamId": "BOU",
     "teamName": "AFC Bournemouth"
   },
   {
-    "position": 8,
-    "teamId": "BRE",
-    "teamName": "Brentford FC"
+    "position": 5,
+    "teamId": "LIV",
+    "teamName": "Liverpool FC"
   },
   {
-    "position": 9,
+    "position": 6,
     "teamId": "LEE",
     "teamName": "Leeds United FC"
   },
   {
+    "position": 7,
+    "teamId": "EVE",
+    "teamName": "Everton FC"
+  },
+  {
+    "position": 8,
+    "teamId": "CHE",
+    "teamName": "Chelsea FC"
+  },
+  {
+    "position": 9,
+    "teamId": "TOT",
+    "teamName": "Tottenham Hotspur FC"
+  },
+  {
     "position": 10,
-    "teamId": "AVL",
-    "teamName": "Aston Villa FC"
+    "teamId": "BRE",
+    "teamName": "Brentford FC"
   },
   {
     "position": 11,
-    "teamId": "TOT",
-    "teamName": "Tottenham Hotspur FC"
+    "teamId": "AVL",
+    "teamName": "Aston Villa FC"
   },
   {
     "position": 12,
@@ -61,13 +61,13 @@
   },
   {
     "position": 13,
-    "teamId": "HUL",
-    "teamName": "Hull City AFC"
+    "teamId": "COV",
+    "teamName": "Coventry City FC"
   },
   {
     "position": 14,
-    "teamId": "IPS",
-    "teamName": "Ipswich Town FC"
+    "teamId": "HUL",
+    "teamName": "Hull City AFC"
   },
   {
     "position": 15,
@@ -76,23 +76,23 @@
   },
   {
     "position": 16,
+    "teamId": "IPS",
+    "teamName": "Ipswich Town FC"
+  },
+  {
+    "position": 17,
     "teamId": "NOT",
     "teamName": "Nottingham Forest FC"
   },
   {
-    "position": 17,
-    "teamId": "COV",
-    "teamName": "Coventry City FC"
-  },
-  {
     "position": 18,
-    "teamId": "MUN",
-    "teamName": "Manchester United FC"
+    "teamId": "SUN",
+    "teamName": "Sunderland AFC"
   },
   {
     "position": 19,
-    "teamId": "SUN",
-    "teamName": "Sunderland AFC"
+    "teamId": "MUN",
+    "teamName": "Manchester United FC"
   },
   {
     "position": 20,
