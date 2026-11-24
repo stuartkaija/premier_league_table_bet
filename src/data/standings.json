@@ -26,13 +26,13 @@
   },
   {
     "position": 6,
-    "teamId": "LEE",
-    "teamName": "Leeds United FC"
+    "teamId": "BRE",
+    "teamName": "Brentford FC"
   },
   {
     "position": 7,
-    "teamId": "EVE",
-    "teamName": "Everton FC"
+    "teamId": "LEE",
+    "teamName": "Leeds United FC"
   },
   {
     "position": 8,
@@ -41,13 +41,13 @@
   },
   {
     "position": 9,
-    "teamId": "TOT",
-    "teamName": "Tottenham Hotspur FC"
+    "teamId": "EVE",
+    "teamName": "Everton FC"
   },
   {
     "position": 10,
-    "teamId": "BRE",
-    "teamName": "Brentford FC"
+    "teamId": "TOT",
+    "teamName": "Tottenham Hotspur FC"
   },
   {
     "position": 11,
