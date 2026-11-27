@@ -66,23 +66,23 @@
   },
   {
     "position": 14,
+    "teamId": "NOT",
+    "teamName": "Nottingham Forest FC"
+  },
+  {
+    "position": 15,
     "teamId": "COV",
     "teamName": "Coventry City FC"
   },
   {
-    "position": 15,
+    "position": 16,
     "teamId": "FUL",
     "teamName": "Fulham FC"
   },
   {
-    "position": 16,
+    "position": 17,
     "teamId": "IPS",
     "teamName": "Ipswich Town FC"
-  },
-  {
-    "position": 17,
-    "teamId": "NOT",
-    "teamName": "Nottingham Forest FC"
   },
   {
     "position": 18,
