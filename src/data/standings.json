@@ -11,13 +11,13 @@
   },
   {
     "position": 3,
-    "teamId": "BHA",
-    "teamName": "Brighton & Hove Albion FC"
+    "teamId": "LIV",
+    "teamName": "Liverpool FC"
   },
   {
     "position": 4,
-    "teamId": "LIV",
-    "teamName": "Liverpool FC"
+    "teamId": "BHA",
+    "teamName": "Brighton & Hove Albion FC"
   },
   {
     "position": 5,
@@ -36,33 +36,33 @@
   },
   {
     "position": 8,
-    "teamId": "TOT",
-    "teamName": "Tottenham Hotspur FC"
-  },
-  {
-    "position": 9,
-    "teamId": "HUL",
-    "teamName": "Hull City AFC"
-  },
-  {
-    "position": 10,
-    "teamId": "EVE",
-    "teamName": "Everton FC"
-  },
-  {
-    "position": 11,
     "teamId": "CHE",
     "teamName": "Chelsea FC"
   },
   {
-    "position": 12,
+    "position": 9,
     "teamId": "NEW",
     "teamName": "Newcastle United FC"
   },
   {
-    "position": 13,
+    "position": 10,
+    "teamId": "HUL",
+    "teamName": "Hull City AFC"
+  },
+  {
+    "position": 11,
+    "teamId": "TOT",
+    "teamName": "Tottenham Hotspur FC"
+  },
+  {
+    "position": 12,
     "teamId": "AVL",
     "teamName": "Aston Villa FC"
+  },
+  {
+    "position": 13,
+    "teamId": "EVE",
+    "teamName": "Everton FC"
   },
   {
     "position": 14,
