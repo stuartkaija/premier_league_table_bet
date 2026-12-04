@@ -36,23 +36,23 @@
   },
   {
     "position": 8,
+    "teamId": "TOT",
+    "teamName": "Tottenham Hotspur FC"
+  },
+  {
+    "position": 9,
     "teamId": "CHE",
     "teamName": "Chelsea FC"
   },
   {
-    "position": 9,
+    "position": 10,
     "teamId": "NEW",
     "teamName": "Newcastle United FC"
   },
   {
-    "position": 10,
+    "position": 11,
     "teamId": "HUL",
     "teamName": "Hull City AFC"
-  },
-  {
-    "position": 11,
-    "teamId": "TOT",
-    "teamName": "Tottenham Hotspur FC"
   },
   {
     "position": 12,
@@ -76,13 +76,13 @@
   },
   {
     "position": 16,
-    "teamId": "IPS",
-    "teamName": "Ipswich Town FC"
+    "teamId": "FUL",
+    "teamName": "Fulham FC"
   },
   {
     "position": 17,
-    "teamId": "FUL",
-    "teamName": "Fulham FC"
+    "teamId": "IPS",
+    "teamName": "Ipswich Town FC"
   },
   {
     "position": 18,
