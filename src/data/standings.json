@@ -21,8 +21,8 @@
   },
   {
     "position": 5,
-    "teamId": "BOU",
-    "teamName": "AFC Bournemouth"
+    "teamId": "LEE",
+    "teamName": "Leeds United FC"
   },
   {
     "position": 6,
@@ -31,28 +31,28 @@
   },
   {
     "position": 7,
-    "teamId": "LEE",
-    "teamName": "Leeds United FC"
-  },
-  {
-    "position": 8,
-    "teamId": "TOT",
-    "teamName": "Tottenham Hotspur FC"
-  },
-  {
-    "position": 9,
     "teamId": "CHE",
     "teamName": "Chelsea FC"
   },
   {
+    "position": 8,
+    "teamId": "BOU",
+    "teamName": "AFC Bournemouth"
+  },
+  {
+    "position": 9,
+    "teamId": "HUL",
+    "teamName": "Hull City AFC"
+  },
+  {
     "position": 10,
-    "teamId": "NEW",
-    "teamName": "Newcastle United FC"
+    "teamId": "TOT",
+    "teamName": "Tottenham Hotspur FC"
   },
   {
     "position": 11,
-    "teamId": "HUL",
-    "teamName": "Hull City AFC"
+    "teamId": "NEW",
+    "teamName": "Newcastle United FC"
   },
   {
     "position": 12,
@@ -86,13 +86,13 @@
   },
   {
     "position": 18,
-    "teamId": "SUN",
-    "teamName": "Sunderland AFC"
+    "teamId": "MUN",
+    "teamName": "Manchester United FC"
   },
   {
     "position": 19,
-    "teamId": "MUN",
-    "teamName": "Manchester United FC"
+    "teamId": "SUN",
+    "teamName": "Sunderland AFC"
   },
   {
     "position": 20,
