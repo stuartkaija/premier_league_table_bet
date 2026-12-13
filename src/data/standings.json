@@ -16,18 +16,18 @@
   },
   {
     "position": 4,
+    "teamId": "BRE",
+    "teamName": "Brentford FC"
+  },
+  {
+    "position": 5,
     "teamId": "BHA",
     "teamName": "Brighton & Hove Albion FC"
   },
   {
-    "position": 5,
+    "position": 6,
     "teamId": "LEE",
     "teamName": "Leeds United FC"
-  },
-  {
-    "position": 6,
-    "teamId": "BRE",
-    "teamName": "Brentford FC"
   },
   {
     "position": 7,
@@ -41,23 +41,23 @@
   },
   {
     "position": 9,
+    "teamId": "NEW",
+    "teamName": "Newcastle United FC"
+  },
+  {
+    "position": 10,
     "teamId": "HUL",
     "teamName": "Hull City AFC"
   },
   {
-    "position": 10,
+    "position": 11,
     "teamId": "TOT",
     "teamName": "Tottenham Hotspur FC"
   },
   {
-    "position": 11,
+    "position": 12,
     "teamId": "AVL",
     "teamName": "Aston Villa FC"
-  },
-  {
-    "position": 12,
-    "teamId": "NEW",
-    "teamName": "Newcastle United FC"
   },
   {
     "position": 13,
@@ -81,13 +81,13 @@
   },
   {
     "position": 17,
-    "teamId": "IPS",
-    "teamName": "Ipswich Town FC"
+    "teamId": "SUN",
+    "teamName": "Sunderland AFC"
   },
   {
     "position": 18,
-    "teamId": "SUN",
-    "teamName": "Sunderland AFC"
+    "teamId": "IPS",
+    "teamName": "Ipswich Town FC"
   },
   {
     "position": 19,
