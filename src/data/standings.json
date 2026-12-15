@@ -26,33 +26,33 @@
   },
   {
     "position": 6,
+    "teamId": "HUL",
+    "teamName": "Hull City AFC"
+  },
+  {
+    "position": 7,
     "teamId": "LEE",
     "teamName": "Leeds United FC"
   },
   {
-    "position": 7,
+    "position": 8,
     "teamId": "CHE",
     "teamName": "Chelsea FC"
   },
   {
-    "position": 8,
+    "position": 9,
     "teamId": "AVL",
     "teamName": "Aston Villa FC"
   },
   {
-    "position": 9,
+    "position": 10,
     "teamId": "NEW",
     "teamName": "Newcastle United FC"
   },
   {
-    "position": 10,
+    "position": 11,
     "teamId": "BOU",
     "teamName": "AFC Bournemouth"
-  },
-  {
-    "position": 11,
-    "teamId": "HUL",
-    "teamName": "Hull City AFC"
   },
   {
     "position": 12,
