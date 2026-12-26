@@ -6,13 +6,13 @@
   },
   {
     "position": 2,
-    "teamId": "MCI",
-    "teamName": "Manchester City FC"
+    "teamId": "BHA",
+    "teamName": "Brighton & Hove Albion FC"
   },
   {
     "position": 3,
-    "teamId": "BHA",
-    "teamName": "Brighton & Hove Albion FC"
+    "teamId": "MCI",
+    "teamName": "Manchester City FC"
   },
   {
     "position": 4,
@@ -21,28 +21,28 @@
   },
   {
     "position": 5,
-    "teamId": "LEE",
-    "teamName": "Leeds United FC"
-  },
-  {
-    "position": 6,
-    "teamId": "BRE",
-    "teamName": "Brentford FC"
-  },
-  {
-    "position": 7,
     "teamId": "AVL",
     "teamName": "Aston Villa FC"
   },
   {
+    "position": 6,
+    "teamId": "LEE",
+    "teamName": "Leeds United FC"
+  },
+  {
+    "position": 7,
+    "teamId": "BRE",
+    "teamName": "Brentford FC"
+  },
+  {
     "position": 8,
-    "teamId": "NEW",
-    "teamName": "Newcastle United FC"
+    "teamId": "HUL",
+    "teamName": "Hull City AFC"
   },
   {
     "position": 9,
-    "teamId": "HUL",
-    "teamName": "Hull City AFC"
+    "teamId": "NEW",
+    "teamName": "Newcastle United FC"
   },
   {
     "position": 10,
@@ -51,13 +51,13 @@
   },
   {
     "position": 11,
-    "teamId": "BOU",
-    "teamName": "AFC Bournemouth"
+    "teamId": "TOT",
+    "teamName": "Tottenham Hotspur FC"
   },
   {
     "position": 12,
-    "teamId": "TOT",
-    "teamName": "Tottenham Hotspur FC"
+    "teamId": "BOU",
+    "teamName": "AFC Bournemouth"
   },
   {
     "position": 13,
@@ -71,13 +71,13 @@
   },
   {
     "position": 15,
-    "teamId": "COV",
-    "teamName": "Coventry City FC"
+    "teamId": "SUN",
+    "teamName": "Sunderland AFC"
   },
   {
     "position": 16,
-    "teamId": "SUN",
-    "teamName": "Sunderland AFC"
+    "teamId": "COV",
+    "teamName": "Coventry City FC"
   },
   {
     "position": 17,
@@ -86,13 +86,13 @@
   },
   {
     "position": 18,
-    "teamId": "CRY",
-    "teamName": "Crystal Palace FC"
+    "teamId": "IPS",
+    "teamName": "Ipswich Town FC"
   },
   {
     "position": 19,
-    "teamId": "IPS",
-    "teamName": "Ipswich Town FC"
+    "teamId": "CRY",
+    "teamName": "Crystal Palace FC"
   },
   {
     "position": 20,
